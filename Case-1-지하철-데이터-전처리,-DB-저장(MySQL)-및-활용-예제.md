@@ -97,10 +97,21 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/16.PNG?raw=true)
-
+* Transform 카테고리에 있는 Add constants Step을 통해 C06부터 C24까지 '상수'를 추가합니다.
+* Pentaho Transformation안에서 이뤄지는 작업에 국한하여 정의를 내리자면, 상수는 '한 번 지정해놓고 계속 사용이 가능한 변경되지 않는 값'이라고 할 수 있습니다.
+* C24라는 상수에 24라는 숫자를 입력하면 다른 Step에서(add constants 이후의 작업) C24를 계속 호출하여 24라는 값을 사용할 수 있습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/17.PNG?raw=true)
-
+* output 카테고리에 있는 insert/update Step을 통해 각 시간대 별 승하차 인원을 DB에 저장합니다.
+* CSV파일에 각 시간대 별 탑승인원 수가 필드로 되어있었는데 이 것을 DB의 한 Column에 넣고 이 Column의 값으로 구분하려고 합니다.
+* 원래 1호선 서울역 150 13명, 154명 12명 543명 32명 53명 ... 식으로 저장되어있던 데이터를 아래의 형태로 변환합니다.
+  * 1호선 서울역 150 06시 13명
+  * 1호선 서울역 150 07시 154명
+  * 1호선 서울역 150 08시 12명
+  * 1호선 서울역 150 09시 543명
+  * 1호선 서울역 150 10시 32명 ...
+* insert / update는 'upsert'를 수행하는 Step으로 특정 키 값을 체크하고 (어느 값을 대조할 지는 Step편집창 가운데 위치한 '값 lookup에 사용할 키'에서 설정가능) 만약 해당 키 값으로 이미 DB에 입력된 값이 있다면 나머지 사항을 UPDATE하고, 그렇지 않다면 새로 INSERT를 수행하게 됩니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/18.PNG?raw=true)
 
