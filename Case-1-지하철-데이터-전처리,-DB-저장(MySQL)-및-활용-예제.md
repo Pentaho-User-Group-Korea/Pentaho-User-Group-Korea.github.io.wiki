@@ -94,6 +94,7 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/18.PNG?raw=true)
 
+# 세 번째 Transformation 각 Step별 세부 설명입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/19.PNG?raw=true)
 
