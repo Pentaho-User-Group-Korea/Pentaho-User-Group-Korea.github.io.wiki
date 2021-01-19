@@ -1,6 +1,7 @@
 * Pentaho CE 9.1 버전을 활용하여 지하철 데이터(CSV 형태)를 전처리하여 MySQL에 저장하고 필요한 정보만 XML로 다시 다운로드 받는 Case입니다.
 * 각 과정을 캡쳐하고 편집한 슬라이드 이미지들과 부연 설명을 위한 텍스트가 주 내용입니다.
 * 처음에 이미지를 하나 표출하고 그 아래에 설명이 있는 식으로 작성하였으니 참고바랍니다.
+* 사용한 데이터 출처는 https://data.seoul.go.kr/dataList/OA-12914/S/1/datasetView.do 입니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/1.PNG?raw=true)
