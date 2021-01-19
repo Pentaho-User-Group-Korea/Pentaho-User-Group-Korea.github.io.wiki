@@ -138,3 +138,5 @@
 
 더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요
 <https://www.youtube.com/watch?v=fcS8aBy4Vzg>
+
+공식 홈페이지로 돌아가기 -> <Pentaho-User-Group-Korea.github.io>
