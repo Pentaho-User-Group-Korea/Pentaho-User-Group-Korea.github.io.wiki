@@ -124,6 +124,14 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/19.PNG?raw=true)
 * input 카테고리의 table input Step을 통해 원하는 범주의 데이터만 호출하는 MySQL 쿼리를 입력합니다.
+* 데이터베이스 연결 설정은 펜타호 한국 사용자 그룹 공식 유투브의 기능 설명 영상들을 참고해주시기 바랍니다.
+* where절 조건을 통해 자신이 원하는 범주를 설정할 수 있습니다.
+  * p.onoff = 1 -> 승하차 정보가 담긴 on_off_info 테이블에서 onoff 컬럼의 값이 1(승차)인 것만 가져와라!
+  * p.onoff_dt ='2019-08-15' -> 2019년 8월 15일의 데이터만 가져와라!
+  * p.onoff_tm between 6 and 12 -> 6시부터 12시 사이의 데이터만 가져와라!
+  * 나머지 한 줄은 inner join의 조인조건을 걸어둔 것 큰 의미 없음
+* 이렇게 가져온 결과를 output 카테고리의 XML output Step을 통해 내보냅니다.
+* XML은 데이터 전달에 널리쓰이는 형태로 다양한 방식으로 데이터를 활용할 수 있는 포맷이기에 XML로 저장하게 되었습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/20.PNG?raw=true)
