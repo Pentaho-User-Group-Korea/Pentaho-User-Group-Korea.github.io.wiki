@@ -34,7 +34,7 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/6.PNG?raw=true)
 * 세 번째 Transformation은 DB에 저장된 데이터 중, 원하는 조건의 데이터만 쿼리를 통해 선택한 다음 XML로 다운로드 받습니다.
-* onoff_info(승하차 정보)에는 '역 번호'와 시간대 승하차 정보 등만 담겨 있으며 불필요한 정보를 조건문으로 다 걸러낸 다음에 line_info(지하철 역 정보)와 JOIN하여 역 이름, 호선 정보를 덧붙입니다.
+* onoff_info(승하차 정보)에는 '역 번호'와 시간대 승하차 정보 등만 담겨 있으며 불필요한 정보를 조건문으로 다 걸러낸 다음에 line_info(지하철 역 정보)와 JOIN하여 역 이름 등의 정보를 덧붙입니다.
 <br/>
 
 # 첫 번째 Transformation 각 Step별 세부 설명입니다.
@@ -52,10 +52,11 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/9.PNG?raw=true)
-* Transform 카테고리에 있는 Unique rows (HashSet)을 통해 역번호 필드의 중복데이터를 제거합니다.
-* 승차한 사람의 수와 하차한 사람의 수가 각각 다른 Row에 저장되어있기 때문에 역번호가 항상 2개씩 존재하기 때문입니다.
-* Unique rows(HashSet) Step에서 비교할 필드를 '역번호'로 지정하면 역번호 필드 데이터들의 중복이 제거됩니다.
-* 주의사항 : 필드를 지정하지 않거나, 모든 필드를 가져온 상태에서 다음 단계로 진행하면 모든 필드의 중복이 제거되어 필요한 데이터가 삭제될 수도 있습니다.
+* Transform 카테고리에 있는 String operations Step을 통해 호선 필드의 '호선'이라는 문자열을 제거합니다.
+* 몇 호선인지 구분하는 데에는 숫자 (1~9)만으로 충분하고, '호선'이라는 문자열이 불필요하게 저장 공간 및 메모리 공간을 차지하기 때문입니다.
+* String operations Step에서 Digits옵션의 값을 'only'로 지정하면 해당 문자열에서 '숫자'만 남기고 나머지는 모두 삭제합니다.
+* String operations Step에서 trim옵션의 값을 'right'로 지정한 이유는 (의역: 오른쪽을 잘라내라) '1호선', '2호선' 등 제거할 문자열이 데이터의 오른쪽에 있기 때문입니다.
+* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/10.PNG?raw=true)
