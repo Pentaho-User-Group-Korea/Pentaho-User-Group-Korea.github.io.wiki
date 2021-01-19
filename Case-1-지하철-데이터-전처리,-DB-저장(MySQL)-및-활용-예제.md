@@ -78,13 +78,23 @@
 # 두 번째 Transformation 각 Step별 세부 설명입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/13.PNG?raw=true)
-
+* input 카테고리의 CSV input Step을 한 번 더 사용합니다.
+* 동일한 CSV파일로부터 첫 번째 Transformation때와 동일한 형태의 데이터를 가져옵니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/14.PNG?raw=true)
-
+* Transform 카테고리의 Replace in String Step을 활용합니다.
+* 직역하자면 '문자열 바꿔치기'인데 데이터 필드의 값 중 특정 문자열을 내가 바꾸려는 값으로 바꿉니다.
+* 이 단계에서는 구분 필드의 데이터 중 승차를 1, 하차를 0이라는 숫자로 바꿔서 메모리 및 저장공간을 아끼고자 하였습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/15.PNG?raw=true)
-
+* Transform 카테고리에 있는 String operations Step을 통해 호선 필드의 '호선'이라는 문자열을 제거합니다.
+* 몇 호선인지 구분하는 데에는 숫자 (1~9)만으로 충분하고, '호선'이라는 문자열이 불필요하게 저장 공간 및 메모리 공간을 차지하기 때문입니다.
+* String operations Step에서 Digits옵션의 값을 'only'로 지정하면 해당 문자열에서 '숫자'만 남기고 나머지는 모두 삭제합니다.
+* String operations Step에서 trim옵션의 값을 'right'로 지정한 이유는 (의역: 오른쪽을 잘라내라) '1호선', '2호선' 등 제거할 문자열이 데이터의 오른쪽에 있기 때문입니다.
+* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/16.PNG?raw=true)
 
@@ -100,3 +110,6 @@
 
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/20.PNG?raw=true)
+
+더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요
+<https://www.youtube.com/watch?v=fcS8aBy4Vzg>
