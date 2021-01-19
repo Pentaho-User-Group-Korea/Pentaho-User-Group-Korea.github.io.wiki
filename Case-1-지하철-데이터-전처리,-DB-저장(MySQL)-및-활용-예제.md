@@ -65,12 +65,17 @@
 * 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
 <br/>
 
-
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/11.PNG?raw=true)
-
+* output 카테고리의 Table Output Step을 활용하여 처리결과를 DB에 입력합니다.
+* 데이터베이스 연결 등의 기초적인 기능은 펜타호 한국 사용자 그룹 공식 유투브에 있는 영상들을 참고해주시기 바랍니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/12.PNG?raw=true)
+* 데이터 DB입력 Before & After입니다.
+* 작업이 이뤄지기 이전 원래 CSV데이터의 형태가 왼쪽이고 MySQL 워크벤치를 통해 DB입력 상태를 확인한 것이 오른쪽 이미지입니다.
+<br/>
 
+# 두 번째 Transformation 각 Step별 세부 설명입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/13.PNG?raw=true)
 
