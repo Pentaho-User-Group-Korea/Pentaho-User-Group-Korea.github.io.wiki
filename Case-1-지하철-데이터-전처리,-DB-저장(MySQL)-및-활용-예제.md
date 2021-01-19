@@ -1,1 +1,1 @@
-![이미지없음](/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/case/1/1.png)
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/1.PNG?raw=true)
