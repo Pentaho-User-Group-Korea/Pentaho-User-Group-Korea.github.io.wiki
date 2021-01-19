@@ -112,13 +112,19 @@
   * 1호선 서울역 150 09시 543명
   * 1호선 서울역 150 10시 32명 ...
 * insert / update는 'upsert'를 수행하는 Step으로 특정 키 값을 체크하고 (어느 값을 대조할 지는 Step편집창 가운데 위치한 '값 lookup에 사용할 키'에서 설정가능) 만약 해당 키 값으로 이미 DB에 입력된 값이 있다면 나머지 사항을 UPDATE하고, 그렇지 않다면 새로 INSERT를 수행하게 됩니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/18.PNG?raw=true)
+* 두 번째 Transformation 원본 데이터와 실제로 DB에 저장된 데이터를 비교한 화면입니다.
+* 원본 데이터는 좌우로 너무 길어서 한 눈에 확인을 다 못했지만, 오른쪽 DB에 저장된 형태는 상대적으로 한 눈에 확인하기 편해졌습니다.
+* 뿐 만 아니라 쿼리에 조건을 걸어 날짜에 상관없이 특정 시간대의 승하차 인원 추이를 파악하는 것도 한결 쉬워졌습니다.
+<br/>
 
 # 세 번째 Transformation 각 Step별 세부 설명입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/19.PNG?raw=true)
-
+* input 카테고리의 table input Step을 통해 원하는 범주의 데이터만 호출하는 MySQL 쿼리를 입력합니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/20.PNG?raw=true)
 
