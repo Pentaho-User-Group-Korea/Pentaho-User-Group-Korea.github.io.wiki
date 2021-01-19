@@ -40,15 +40,23 @@
 # 첫 번째 Transformation 각 Step별 세부 설명입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/7.PNG?raw=true)
-* CSV input Step을 통해 CSV파일 형태로 저장되어 있던 데이터를 Pentaho안에서 작업할 수 있도록 가져옵니다.
-* 이미지 우측이 CSV파일을 엑셀로 열었을 때이고 CSV input Step 편집 창
+* input 카테고리에 있는 CSV input Step을 통해 CSV파일 형태로 저장되어 있던 데이터를 Pentaho안에서 작업할 수 있도록 가져옵니다.
+* CSV파일을 엑셀로 열었을 때 모습(데이터 원본의 형태)은 말풍선 우측의 이미지와 같습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/8.PNG?raw=true)
-
+* Transform 카테고리에 있는 Unique rows (HashSet)을 통해 역번호 필드의 중복데이터를 제거합니다.
+* 승차한 사람의 수와 하차한 사람의 수가 각각 다른 Row에 저장되어있기 때문에 역번호가 항상 2개씩 존재하기 때문입니다.
+* Unique rows(HashSet) Step에서 비교할 필드를 '역번호'로 지정하면 역번호 필드 데이터들의 중복이 제거됩니다.
+* 주의사항 : 필드를 지정하지 않거나, 모든 필드를 가져온 상태에서 다음 단계로 진행하면 모든 필드의 중복이 제거되어 필요한 데이터가 삭제될 수도 있습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/9.PNG?raw=true)
-
+* Transform 카테고리에 있는 Unique rows (HashSet)을 통해 역번호 필드의 중복데이터를 제거합니다.
+* 승차한 사람의 수와 하차한 사람의 수가 각각 다른 Row에 저장되어있기 때문에 역번호가 항상 2개씩 존재하기 때문입니다.
+* Unique rows(HashSet) Step에서 비교할 필드를 '역번호'로 지정하면 역번호 필드 데이터들의 중복이 제거됩니다.
+* 주의사항 : 필드를 지정하지 않거나, 모든 필드를 가져온 상태에서 다음 단계로 진행하면 모든 필드의 중복이 제거되어 필요한 데이터가 삭제될 수도 있습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/10.PNG?raw=true)
 
