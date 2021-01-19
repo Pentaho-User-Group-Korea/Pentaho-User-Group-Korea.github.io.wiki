@@ -60,6 +60,10 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/10.PNG?raw=true)
+* 이렇게 다듬어진 데이터의 Before & After입니다.
+* 호선, 역번호, 역명 필드가 DB 테이블에 저장될 것이며 원래 (1호선, 150 서울역) 형태로 저장되어있던 데이터가 (1,150,서울역)형태로 바뀌며 각 Row의 중복도 없어졌습니다.
+* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
+<br/>
 
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/11.PNG?raw=true)
