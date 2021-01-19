@@ -37,8 +37,12 @@
 * onoff_info(승하차 정보)에는 '역 번호'와 시간대 승하차 정보 등만 담겨 있으며 불필요한 정보를 조건문으로 다 걸러낸 다음에 line_info(지하철 역 정보)와 JOIN하여 역 이름, 호선 정보를 덧붙입니다.
 <br/>
 
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/7.PNG?raw=true)
+# 첫 번째 Transformation 각 Step별 세부 설명입니다.
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/7.PNG?raw=true)
+* CSV input Step을 통해 CSV파일 형태로 저장되어 있던 데이터를 Pentaho안에서 작업할 수 있도록 가져옵니다.
+* 이미지 우측이 CSV파일을 엑셀로 열었을 때이고 CSV input Step 편집 창
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/8.PNG?raw=true)
 
