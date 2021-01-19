@@ -2,40 +2,41 @@
 * 각 과정을 캡쳐하고 편집한 슬라이드 이미지들과 부연 설명을 위한 텍스트가 주 내용입니다.
 * 처음에 이미지를 하나 표출하고 그 아래에 설명이 있는 식으로 작성하였으니 참고바랍니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/1.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/1.PNG?raw=true)
 * 본 컨텐츠는 익명의 시니어 개발자가 기본 설계를 하였고 그 것을 본 게시물 작성자가 수정한 뒤 재정리한 것입니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/2.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/2.PNG?raw=true)
 * 이 Case는 Job 하나 안에 Transformation 3개를 배치했습니다. 각 Transform의 역할은 Step 이름으로 확인할 수 있습니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/3.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/3.PNG?raw=true)
 * Pentaho에서 Job을 실행하기 위해선 'Start' Job Entry가 필요합니다.
 * 초기 설정은 화면 말풍선 안에 나와있는 것과 같습니다. 한 번 작업을 수행하고 종료됩니다.
 * 옵션 값을 조정하면, 동일한 작업을 여러번 반복하는 것이 가능하며 그 사이의 간격도 조정이 가능합니다.
 * 해당 Job Entry에 대해 더 정보가 필요한 경우 말풍선 좌측 하단 Help버튼을 누르면 공식문서가 나옵니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/4.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/4.PNG?raw=true)
 * 첫 번째 Transformation은 CSV파일로부터 지하철 역 정보를 추출해내는 것이 목적입니다.
 * 호선 정보, 역 이름, 역 번호를 중복이 없는 형태로 저장합니다.
 * 중복되는 데이터와 공백 등이 없는 깨끗한 데이터만 남겨서 효율성을 제고하고자 합니다.
 * 이렇게 처리된 데이터는 line_info라는 테이블에 저장됩니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/5.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/5.PNG?raw=true)
 * 두 번째 Transformation은 CSV파일로부터 승하차 정보를 추출해내는 것이 목적입니다.
 * 역 번호, 승차/하차 여부, 승하차 시간 등을 저장합니다.
 * 데이터를 처리하는 와중에 발생하는 작업량을 줄이기 위해 문자열을 숫자로 치환하거나, 불필요한 문자열 및 공백 제거 등의 작업을 수행합니다.
 * 이렇게 처리된 데이터는 onoff_info라는 테이블에 저장됩니다.
 <br/>
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/6.PNG?raw=true)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/6.PNG?raw=true)
 * 세 번째 Transformation은 DB에 저장된 데이터 중, 원하는 조건의 데이터만 쿼리를 통해 선택한 다음 XML로 다운로드 받습니다.
 * onoff_info(승하차 정보)에는 '역 번호'와 시간대 승하차 정보 등만 담겨 있으며 불필요한 정보를 조건문으로 다 걸러낸 다음에 line_info(지하철 역 정보)와 JOIN하여 역 이름, 호선 정보를 덧붙입니다.
 <br/>
+
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/1/7.PNG?raw=true)
 
 
