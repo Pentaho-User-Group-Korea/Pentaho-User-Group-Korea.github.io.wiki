@@ -55,19 +55,20 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/10.PNG?raw=true)
-* 이렇게 다듬어진 데이터의 Before & After입니다.
-* 호선, 역번호, 역명 필드가 DB 테이블에 저장될 것이며 원래 (1호선, 150 서울역) 형태로 저장되어있던 데이터가 (1,150,서울역)형태로 바뀌며 각 Row의 중복도 없어졌습니다.
-* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
+* Transform 카테고리의 String operations Step을 다시 사용합니다. Digits 옵션 필드의 설정값을 'only'로 설정하면 숫자 형태인 문자열만 남게됩니다.
+* 이 과정을 통해 '3이다'라는 값이 있을 경우 '3'으로 완벽히 바뀌게됩니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/11.PNG?raw=true)
-* output 카테고리의 Table Output Step을 활용하여 처리결과를 DB에 입력합니다.
-* 데이터베이스 연결 등의 기초적인 기능은 펜타호 한국 사용자 그룹 공식 유투브에 있는 영상들을 참고해주시기 바랍니다.
+* 사람이 보기엔 숫자 형태로 바뀌었지만, 데이터 형태는 아직 String (문자열)이므로 이를 숫자형태의 데이터 형태로 바꿔줘야합니다.
+* 그래야 이 데이터값들을 대상으로 계산 및 집계를 하여 원하는 데이터를 얻어낼 수 있습니다.
+* Transform 카테고리의 Calculator Step은 단순한 계산기가 아니라 숫자 형태의 데이터를 다루는 다양한 기능을 제공하며, 이 Step을 통해 숫자형 데이터 (number)로 데이터 형태를 치환합니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/12.PNG?raw=true)
-* 데이터 DB입력 Before & After입니다.
-* 작업이 이뤄지기 이전 원래 CSV데이터의 형태가 왼쪽이고 MySQL 워크벤치를 통해 DB입력 상태를 확인한 것이 오른쪽 이미지입니다.
+* 이제 데이터들이 숫자로 바뀌었기 때문에 Formula Step의 계산 함수 sum()을 사용할 수 있게되었습니다.
+* sum은 소괄호 안에 있는 숫자 값들을 더해 총합을 구하는 함수이며, 각 요소를 세미콜론 ( ; )으로 구분합니다. Ex : sum(5;3) = 8
+* 특정 데이터 필드의 값을 넣고 싶을 경우 데이터 필드 이름을 대괄호 안에 넣으면 해당 필드의 값을 사용하게 됩니다. Ex : 데이터 필드 score1에 3이라는 값이 있고 score2에 2라는 값이 Number데이터 형태로 들어있다고 가정했을 때, sum([score1];[score2])를 실행하면 sum(3;2)와 같은 결과인 5가 나옵니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/13.PNG?raw=true)
