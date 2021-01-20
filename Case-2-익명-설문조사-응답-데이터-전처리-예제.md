@@ -36,22 +36,22 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/7.PNG?raw=true)
-* 응답일시
+* 응답일시의 데이터가 너무 길어서 (Ex : 2020-01-21 09:00:36 ...) 응답일시 대신 응답자들을 구분할 순번을 대신 생성하기로 했습니다.
+* Transform 카테고리의 Add sequence Step을 통해 순번을 매기는 작업을 진행했습니다.
+* 이미지에 나와있는 설정값은 대부분 기본 설정 값을 그대로 사용했습니다. (Step 이름 및 값의 이름 제외)
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/8.PNG?raw=true)
-* Transform 카테고리에 있는 Unique rows (HashSet)을 통해 역번호 필드의 중복데이터를 제거합니다.
-* 승차한 사람의 수와 하차한 사람의 수가 각각 다른 Row에 저장되어있기 때문에 역번호가 항상 2개씩 존재하기 때문입니다.
-* Unique rows(HashSet) Step에서 비교할 필드를 '역번호'로 지정하면 역번호 필드 데이터들의 중복이 제거됩니다.
-* 주의사항 : 필드를 지정하지 않거나, 모든 필드를 가져온 상태에서 다음 단계로 진행하면 모든 필드의 중복이 제거되어 필요한 데이터가 삭제될 수도 있습니다.
+* 문자 형태의 응답 데이터를 숫자로 바꾸기 전에, 공백을 먼저 제거하는 작업을 진행했습니다.
+* '그렇다'라는 데이터를 처리한다고 가정해보겠습니다.
+  * 이 경우 '매우 그렇다'에도 '그렇다'가 들어가고 그냥 '그렇다'에도 동일한 문자열이 들어갑니다.
+  * 만약 '그렇다'라는 문자열을 '3'으로 바꾸는 작업을 진행할 경우, '매우 그렇다'라는 문자열이 '매우 3'이 될 수도 있습니다.
+  * 문자열 처리 과정 중 생길 수 있는 문제를 미리 예방하기 위해 공백을 제거하는 작업을 거치며, 전체 문자열이 정확히 일치하여야만 처리하도록 설정을 해줘야 합니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/9.PNG?raw=true)
-* Transform 카테고리에 있는 String operations Step을 통해 호선 필드의 '호선'이라는 문자열을 제거합니다.
-* 몇 호선인지 구분하는 데에는 숫자 (1~9)만으로 충분하고, '호선'이라는 문자열이 불필요하게 저장 공간 및 메모리 공간을 차지하기 때문입니다.
-* String operations Step에서 Digits옵션의 값을 'only'로 지정하면 해당 문자열에서 '숫자'만 남기고 나머지는 모두 삭제합니다.
-* String operations Step에서 trim옵션의 값을 'right'로 지정한 이유는 (의역: 오른쪽을 잘라내라) '1호선', '2호선' 등 제거할 문자열이 데이터의 오른쪽에 있기 때문입니다.
-* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
+* Transform 카테고리에 있는 Replace in string Step을 통해 '매우그렇다' ~ '매우그렇지않다'형태의 문자데이터를 '5'~'1'의 숫자로 바꿔줍니다.
+* 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/10.PNG?raw=true)
