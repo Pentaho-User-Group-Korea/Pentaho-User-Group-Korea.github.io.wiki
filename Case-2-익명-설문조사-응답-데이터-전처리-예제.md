@@ -51,7 +51,7 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/9.PNG?raw=true)
 * Transform 카테고리에 있는 Replace in string Step을 통해 '매우그렇다' ~ '매우그렇지않다'형태의 문자데이터를 '5'~'1'의 숫자로 바꿔줍니다.
-* 
+* 이 과정은 '보통' -> '3'으로 치환하며, '보통이다'라는 문자열은 '3이다'로 다시 바뀌기 때문에 추가 작업이 필요합니다. ( 설문조사 설계 단계에서의 실수로 인한 문제점)
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/10.PNG?raw=true)
@@ -108,20 +108,7 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/18.PNG?raw=true)
-* 두 번째 Transformation 원본 데이터와 실제로 DB에 저장된 데이터를 비교한 화면입니다.
-* 원본 데이터는 좌우로 너무 길어서 한 눈에 확인을 다 못했지만, 오른쪽 DB에 저장된 형태는 상대적으로 한 눈에 확인하기 편해졌습니다.
-* 뿐 만 아니라 쿼리에 조건을 걸어 날짜에 상관없이 특정 시간대의 승하차 인원 추이를 파악하는 것도 한결 쉬워졌습니다.
-<br/>
-
-* input 카테고리의 table input Step을 통해 원하는 범주의 데이터만 호출하는 MySQL 쿼리를 입력합니다.
-* 데이터베이스 연결 설정은 펜타호 한국 사용자 그룹 공식 유투브의 기능 설명 영상들을 참고해주시기 바랍니다.
-* where절 조건을 통해 자신이 원하는 범주를 설정할 수 있습니다.
-  * p.onoff = 1 -> 승하차 정보가 담긴 on_off_info 테이블에서 onoff 컬럼의 값이 1(승차)인 것만 가져와라!
-  * p.onoff_dt ='2019-08-15' -> 2019년 8월 15일의 데이터만 가져와라!
-  * p.onoff_tm between 6 and 12 -> 6시부터 12시 사이의 데이터만 가져와라!
-  * 나머지 한 줄은 inner join의 조인조건을 걸어둔 것 큰 의미 없음
-* 이렇게 가져온 결과를 output 카테고리의 XML output Step을 통해 내보냅니다.
-* XML은 데이터 전달에 널리쓰이는 형태로 다양한 방식으로 데이터를 활용할 수 있는 포맷이기에 XML로 저장하게 되었습니다.
+* 본 예제는 초기 단계의 예제이기에 미흡한 점이 많아 효율적으로 개선한 Upgrade 예제를 추가로 제공할 예정입니다.
 <br/>
 
 더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요
