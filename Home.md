@@ -1,3 +1,5 @@
 # 펜타호 활용 사례 목록
 
 1. 지하철 데이터 전처리, DB 저장 및 활용 예제 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/Case-1-지하철-데이터-전처리,-DB-저장(MySQL)-및-활용-예제) [설명영상](https://www.youtube.com/watch?v=fcS8aBy4Vzg)
+
+2. 익명 설문조사 응답 데이터 전처리 및 분리 저장 예제 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/Case-2-익명-설문조사-응답-데이터-전처리-예제) [설명영상](https://youtu.be/nIPmgynoZLo)
