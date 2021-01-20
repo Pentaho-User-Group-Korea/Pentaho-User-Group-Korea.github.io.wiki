@@ -1,4 +1,4 @@
-* Pentaho CE 9.1 버전을 활용하여 익명 설문조사 응답 데이터(Excel 형태)를 전처리하여 일부분(건의사항 : 장문형 데이터)은 Txt파일로, 전처리, 집계 등을 마친 통계데이터는 XML로 다운로드 받아 별도로 보관하는 예제입니다.
+* Pentaho CE 9.1 버전을 활용하여 익명 설문조사 응답 데이터(Excel 형태)를 전처리하여 일부분(건의사항 : 장문형 데이터)은 Txt파일로, 전처리&집계 등을 마친 통계데이터는 XML로 다운로드 받아 별도로 보관하는 예제입니다.
 * 각 과정을 캡쳐하고 편집한 슬라이드 이미지들과 부연 설명을 위한 텍스트가 주 내용입니다.
 * 처음에 이미지를 하나 표출하고 그 아래에 설명이 있는 식으로 작성하였으니 참고바랍니다.
 * 사용한 데이터는 자체적으로 제작한 샘플 데이터 입니다.
@@ -20,7 +20,7 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/4.PNG?raw=true)
 * 데이터 처리 프로세스는 상단과 같습니다.
 * 한 번의 프로세스로 결과물 파일이 3개 나오게 됩니다. (txt파일 1개, XML파일 2개)
-* 단순히 데이터를 집계하고 그 결과를 표출하는 것은 Excel로도 할 수 있지만, 한 번의 프로세스를 통해 다양한 형태의 결과물을 얻을 수 있다는 점을 강조하고자 하였습니다.
+* 단순히 데이터를 집계하고 그 결과를 표출하는 것은 Excel로도 할 수 있지만, Pentaho를 사용하면 한 번의 프로세스를 통해 다양한 형태의 결과물을 얻을 수 있습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/5.PNG?raw=true)
@@ -30,13 +30,13 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/6.PNG?raw=true)
-* 세 번째 Transformation은 DB에 저장된 데이터 중, 원하는 조건의 데이터만 쿼리를 통해 선택한 다음 XML로 다운로드 받습니다.
-* onoff_info(승하차 정보)에는 '역 번호'와 시간대 승하차 정보 등만 담겨 있으며 불필요한 정보를 조건문으로 다 걸러낸 다음에 line_info(지하철 역 정보)와 JOIN하여 역 이름 등의 정보를 덧붙입니다.
+* input 카테고리에 있는 Microsoft excel input Step을 통해 Excel파일 형태로 저장되어 있던 데이터를 Pentaho안에서 작업할 수 있도록 가져옵니다.
+* 특이사항으로 '응답일시'를 제외한 모든 필드의 데이터타입이 String입니다.
+* Excel input step을 통해 데이터를 가져오는 방법은 'pentaho user group korea' 공식 유투브의 lv1 영상 목록을 참고해주시기 바랍니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/7.PNG?raw=true)
-* input 카테고리에 있는 CSV input Step을 통해 CSV파일 형태로 저장되어 있던 데이터를 Pentaho안에서 작업할 수 있도록 가져옵니다.
-* CSV파일을 엑셀로 열었을 때 모습(데이터 원본의 형태)은 말풍선 우측의 이미지와 같습니다.
+* 응답일시
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/8.PNG?raw=true)
