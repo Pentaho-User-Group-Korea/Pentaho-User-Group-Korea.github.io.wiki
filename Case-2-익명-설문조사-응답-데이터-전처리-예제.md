@@ -67,45 +67,44 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/12.PNG?raw=true)
 * 이제 데이터들이 숫자로 바뀌었기 때문에 Formula Step의 계산 함수 sum()을 사용할 수 있게되었습니다.
-* sum은 소괄호 안에 있는 숫자 값들을 더해 총합을 구하는 함수이며, 각 요소를 세미콜론 ( ; )으로 구분합니다. Ex : sum(5;3) = 8
-* 특정 데이터 필드의 값을 넣고 싶을 경우 데이터 필드 이름을 대괄호 안에 넣으면 해당 필드의 값을 사용하게 됩니다. Ex : 데이터 필드 score1에 3이라는 값이 있고 score2에 2라는 값이 Number데이터 형태로 들어있다고 가정했을 때, sum([score1];[score2])를 실행하면 sum(3;2)와 같은 결과인 5가 나옵니다.
+* sum은 소괄호 안에 있는 숫자 값들을 더해 총합을 구하는 함수이며, 각 요소를 세미콜론 ( ; )으로 구분합니다.
+  * sum(5;3) = 8
+* 특정 데이터 필드의 값을 넣고 싶을 경우 데이터 필드 이름을 대괄호 안에 넣으면 해당 필드의 값을 사용하게 됩니다.
+  * 데이터 필드 score1에 3이라는 값이 있고 score2에 2라는 값이 Number데이터 형태로 들어있다고 가정
+  * sum([score1];[score2])를 실행하면 sum(3;2)와 같은 결과인 5가 나옵니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/13.PNG?raw=true)
-* input 카테고리의 CSV input Step을 한 번 더 사용합니다.
-* 동일한 CSV파일로부터 첫 번째 Transformation때와 동일한 형태의 데이터를 가져옵니다.
+* 펜타호 숙련도 점수(plevel), 통계이론 숙련도 점수(slevel) 그리고 이 둘을 종합한 종합 점수(tlevel)를 구하고 이를 100점 만점 기준으로 표출하려고 합니다.
+* 현재 펜타호 관련 p문항은 10문항으로 만점이 50점이고, 통계이론 관련 s문항은 4문항으로 만점이 20점이기에 각기 다른 계산식을 적용해야 합니다.
+* 종합 점수 관련해서도 통계의 문항 수가 절대적으로 적기 때문에, 점수를 그냥 다 더해서 총 문항수 (10+4 14개)로 나눠버리면 통계 쪽에 전문화된 사람들의 수준이 지나치게 과소 평가될 수 있습니다.
+* 그래서 plevel, slevel, tlevel을 구하는데 각기 다른 함수가 사용되었고 tlevel은 먼저 plevel과 slevel을 구해서 계산한 뒤에 종합점수를 구했습니다.
+  * psum(펜타호 종합점수)가 19점, ssum(통계 종합점수)가 14점인 사람을 예시로 선정
+  * plevel = 19 / 50 * 100 = 38점
+  * slevel = 14 / 20 * 100 = 70점
+  * 위의 사항을 감안하지 않고 무작정 다 더한 다음 총 문항 수로 나눠서 구한 점수 = (19 + 14) / 70 * 100 = 47.15점
+  * 각 문항의 수가 다른 점을 고려해 계산한 점수 tlevel = sum(38;70)/2 = 108 /2 = 54점
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/14.PNG?raw=true)
-* Transform 카테고리의 Replace in String Step을 활용합니다.
-* 직역하자면 '문자열 바꿔치기'인데 데이터 필드의 값 중 특정 문자열을 내가 바꾸려는 값으로 바꿉니다.
-* 이 단계에서는 구분 필드의 데이터 중 승차를 1, 하차를 0이라는 숫자로 바꿔서 메모리 및 저장공간을 아끼고자 하였습니다.
+* 설문지 설계, 분석 과정, 필요한 데이터의 형태가 달라질 수 있기에 개별 응답 데이터를 XML로 보관합니다.
+* 모든 데이터를 보관하는 것이 아니라 필드 탭에서 저장할 필드만 선택하여 저장 (필드 가져오기 버튼을 클릭한 뒤에 필요 없는 필드를 삭제하는 식으로 진행)
+* 본 예제는 XML요소의 이름으로 '익명응답자순번'이라는 한글이 들어갔으며 이로 인해 이상이 생길 수 있기에 XML 태그 이름은 되도록 영어로 설정하는 것을 권유
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/15.PNG?raw=true)
-* Transform 카테고리에 있는 String operations Step을 통해 호선 필드의 '호선'이라는 문자열을 제거합니다.
-* 몇 호선인지 구분하는 데에는 숫자 (1~9)만으로 충분하고, '호선'이라는 문자열이 불필요하게 저장 공간 및 메모리 공간을 차지하기 때문입니다.
-* String operations Step에서 Digits옵션의 값을 'only'로 지정하면 해당 문자열에서 '숫자'만 남기고 나머지는 모두 삭제합니다.
-* String operations Step에서 trim옵션의 값을 'right'로 지정한 이유는 (의역: 오른쪽을 잘라내라) '1호선', '2호선' 등 제거할 문자열이 데이터의 오른쪽에 있기 때문입니다.
-* 이 Step의 수행 결과로 1호선, 1호선, 2호선 ... 9호선으로 저장되어있던 데이터들이 1,1,2 ... 9라는 숫자형태로 바뀌어 메모리 등을 훨씬 적게 차지하게 됩니다.
+* output 카테고리의 text file output으로 건의사항 텍스트만 따로 뽑아내 간편한 형태로 저장하였습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/16.PNG?raw=true)
-* Transform 카테고리에 있는 Add constants Step을 통해 C06부터 C24까지 '상수'를 추가합니다.
-* Pentaho Transformation안에서 이뤄지는 작업에 국한하여 정의를 내리자면, 상수는 '한 번 지정해놓고 계속 사용이 가능한 변경되지 않는 값'이라고 할 수 있습니다.
-* C24라는 상수에 24라는 숫자를 입력하면 다른 Step에서(add constants 이후의 작업) C24를 계속 호출하여 24라는 값을 사용할 수 있습니다.
+* statistics 카테고리의 Memory Group by Step을 사용합니다.
+* 기존 Step은 Row별로(가로 기준, 데이터 개별 건수 별) 데이터를 처리했지만 이 Step은 데이터 필드 단위로 데이터를 집계할 때 사용됩니다.
+* Average의 약자인 av를 평균을 의미하기 위해 사용하였으며 앞에 p,s,t가 붙어서 각각 어느 항목의 평균인지 구분할 수 있습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/17.PNG?raw=true)
-* output 카테고리에 있는 insert/update Step을 통해 각 시간대 별 승하차 인원을 DB에 저장합니다.
-* CSV파일에 각 시간대 별 탑승인원 수가 필드로 되어있었는데 이 것을 DB의 한 Column에 넣고 이 Column의 값으로 구분하려고 합니다.
-* 원래 1호선 서울역 150 13명, 154명 12명 543명 32명 53명 ... 식으로 저장되어있던 데이터를 아래의 형태로 변환합니다.
-  * 1호선 서울역 150 06시 13명
-  * 1호선 서울역 150 07시 154명
-  * 1호선 서울역 150 08시 12명
-  * 1호선 서울역 150 09시 543명
-  * 1호선 서울역 150 10시 32명 ...
-* insert / update는 'upsert'를 수행하는 Step으로 특정 키 값을 체크하고 (어느 값을 대조할 지는 Step편집창 가운데 위치한 '값 lookup에 사용할 키'에서 설정가능) 만약 해당 키 값으로 이미 DB에 입력된 값이 있다면 나머지 사항을 UPDATE하고, 그렇지 않다면 새로 INSERT를 수행하게 됩니다.
+* 이렇게 구한 전체 평균 데이터를 XML로 저장합니다.
+* XML로 만든 데이터를 시각화 라이브러리나 자바 기반 솔루션에 Parameter로 넣어서 데이터를 표출하거나 활용할 수 있습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/2/18.PNG?raw=true)
