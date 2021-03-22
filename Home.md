@@ -15,3 +15,5 @@
 7. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #5 생활인구 데이터 1차 전처리 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%235-생활인구-데이터-1차-전처리) [설명영상](https://youtu.be/nIPmgynoZLo)
 
 8. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #6 생활인구 비교를 통한 영업시간 결정 및 타겟 시간대 별 데이터 2차 처리 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%236-생활인구-비교를-통한-영업시간-결정-및-타겟-시간대-별-데이터-2차-처리) [설명영상](https://youtu.be/nIPmgynoZLo)
+
+9. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #7 최종 결과 도출 및 시각화
