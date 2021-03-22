@@ -13,3 +13,5 @@
 6. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #4 창업 예정 행정구역의 행정동 코드 알아내기 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%234--창업-예정-행정구역의-행정동-코드-알아내기) [설명영상](https://youtu.be/nIPmgynoZLo)
 
 7. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #5 생활인구 데이터 1차 전처리 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%235-생활인구-데이터-1차-전처리) [설명영상](https://youtu.be/nIPmgynoZLo)
+
+8. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #6 생활인구 비교를 통한 영업시간 결정 및 타겟 시간대 별 데이터 2차 처리 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%236-생활인구-비교를-통한-영업시간-결정-및-타겟-시간대-별-데이터-2차-처리) [설명영상](https://youtu.be/nIPmgynoZLo)
