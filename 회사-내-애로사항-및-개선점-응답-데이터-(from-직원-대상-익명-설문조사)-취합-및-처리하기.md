@@ -70,8 +70,8 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/9.PNG?raw=true)
 
 * 취합된 데이터를 Filter rows Step을 통해 나눕니다.
-* 조건에 따라, 조건에 부합하는 Row들(결과값이 True인 Row들)은 디자인 팀에 전달할 개선점 Step으로 향하게 됩니다.
-* 조건에 따라, 조건에 부합하지 않는 Row들(결과값이 False인 Row들)은 영업/기획팀에 전달할 개선점 Step으로 향하게 됩니다. 
+* 조건에 부합하는 Row들(결과값이 True인 Row들)은 디자인 팀에 전달할 개선점 Step으로 향하게 됩니다.
+* 조건에 부합하지 않는 Row들(결과값이 False인 Row들)은 영업/기획팀에 전달할 개선점 Step으로 향하게 됩니다. 
 * 자세한 내용은 아래 슬라이드를 참고하여 주십시요.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/10.PNG?raw=true)
@@ -85,25 +85,39 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/11.PNG?raw=true)
 
+* 각 부서 별로 나뉘어진 데이터는 각각 엑셀 파일로 저장되게 됩니다.
+* 자세한 세부 옵션은 아래 쪽 슬라이드에 나와있습니다.
+
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/12.PNG?raw=true)
+
+* 먼저 디자인 팀의 개선점입니다.
+* 파일 탭에서 결과를 저장할 디렉토리 및 파일명을 입력하였고, 내용 탭은 기본 옵션으로 놔두었습니다.
+* Excel output 필드 탭에서 애로사항 탭만 남겨뒀기 때문에 디자인 팀이 고쳐야 할 애로사항만 엑셀 파일에 입력되었습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/13.PNG?raw=true)
 
+* 영업/기획 팀에 전달할 개선점 Step 또한 거의 동일합니다.
+* 파일 탭에서 결과를 저장할 디렉토리 및 파일명을 입력하였고, 내용 탭은 기본 옵션으로 놔두었습니다.
+* Excel output 필드 탭에서 애로사항 탭만 남겨뒀기 때문에 영업/기획 팀이 고쳐야 할 애로사항만 엑셀 파일에 입력되었습니다.
+* 각 부서 별 애로사항 내용은 다음 슬라이드에 자세히 나와있습니다.
+
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/14.PNG?raw=true)
-
-<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/15.PNG?raw=true)
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/16.PNG?raw=true)
+
+* 펜타호의 장점은 이번 Case에서 수행한 것처럼, 각기 다른 형식의 데이터를 간단하게 취합하고 처리할 수 있다는 것입니다.
+* 그리고 이렇게 처리 로직을 한 번 만들어두면 이 것을 재사용하기 쉽다는 장점 또한 있습니다. (처리 파일이 .ktr확장자 파일로 저장됨)
+* 설령 담당자가 바뀐다고 하더라도, GUI 화면에 Workflow가 나와있기 때문에 이 처리 로직을 파악하고 재사용하기 쉽습니다.
 
 <br/>
 
