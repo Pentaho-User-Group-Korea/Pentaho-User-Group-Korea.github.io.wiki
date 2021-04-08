@@ -11,30 +11,40 @@
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/1.PNG">
 
+* 이번 Case의 대략적인 시나리오입니다.
+* 한 줄로 요약하자면 엑셀 파일 2개의 데이터를 취합해서 다시 엑셀 파일 2개로 내보내겠다는 것입니다.
+
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/2.PNG?raw=true)
 
-* 이번 단계에서 할 일은 창업을 하려는 행정동의 행정동 코드를 얻어낸 다음 그 데이터를 변수에 담아 다음 Transformation으로 전달하는 것입니다.
-  * 본 예제에서는 관악구 낙성대동을 타겟으로 하였습니다.
+* 위의 시나리오를 도식화한 화면입니다.
+* 영업 팀이 적은 애로사항은 청록색 계열로, 디자인 팀이 적은 내용은 붉은 색 계열로 표시했습니다.
+* 맨 처음의 애로사항은 각 부서 별로 취합이 되어있습니다. - 슬라이드 왼쪽처럼
+* 대상 부서에 따라 다시 취합하고 선별하고 분배하는 과정을 거치면 오른 쪽처럼 나오게 됩니다.
+  * 영업 부서가 고칠 점은 영업 부서에게, 디자인 부서가 고칠 점은 디자인 부서에게 가게 됩니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/3.PNG?raw=true)
-* 이번 Transformation에서는 0단계 원본데이터 안에 있는 행정동코드_매핑정보 엑셀파일을 Parameter로 이용합니다.
-* 낙성대동의 행정동코드는 메모리 상의 변수(homecode라고 이름 붙일 예정)에 입력 및 저장하여 바로 다음 Transformation에서 불러올 수 있게 합니다.
-* 결과물이 별도의 파일로 남지는 않습니다.
+* 샘플 엑셀 파일의 실제 모습입니다.
+* 일부러 헤더 및 시트명 등을 다르게 입력했습니다.
+* 각 Excel input Step별로 조금씩 다른 설정 값을 입력하여 이 차이를 동일한 포맷으로 만들 것입니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/4.PNG?raw=true)
+
+* PDI GUI화면에 나오는 Workflow는 위 슬라이드와 같습니다.
+* input 2 -> output 2 구조입니다.
+* 그 중간엔 2개의 Step이 배치되어 취합 및 분배의 역할을 맡습니다.
+
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/5.PNG?raw=true)
-* Excel input Step을 통하여 행정동코드_매핑정보 데이터를 가져옵니다.
-* 시트 탭에서 데이터를 가져올 워크시트를 알맞게 설정하였고, 그 다음 필드 탭에서 [헤더에서 필드 가져오기]버튼을 눌러 데이터를 가져왔습니다.
+* Excel input Step을 통하여 각 엑셀 파일 안에 담긴 데이터를 불러옵니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/6.PNG?raw=true)
-* Filter rows Step을 통해 행정동명 필드의 값이 낙성대동인지 체크하는 조건을 걸어둡니다.
-  * 조건에 부합하여 True인 Row ( 즉 행정동명이 낙성대동인 Row )만 다음 단계로 전달됩니다.
-  * 조건에 부합하지 않는 False인 Row들은 별도의 Step을 지정하지 않았기 때문에 버려지게 됩니다.
-* 이 Step을 통해 처리되는 데이터의 Before & After는 슬라이드 우측을 참고해주십시요.
+* 파일 탭에서는 가져올 파일의 파일/디렉토리 정보를 입력해 파일을 가져옵니다.
+* 파일 탭에서의 설정이 끝나면 시트 탭으로 넘어가 워크시트 가져오기 버튼을 통하여 읽어올 시트 리스트에 시트 정보를 세팅합니다.
+  * 시작 로우와 시작 컬럼은 초기값이 0입니다. 디자인팀 애로사항 엑셀 파일은 첫 번째 줄과 첫 번째 칸부터 헤더가 시작되므로 그대로 놔두어도 됩니다.
+
 <br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/7.PNG">
