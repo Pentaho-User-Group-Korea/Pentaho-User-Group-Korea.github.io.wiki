@@ -62,13 +62,24 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/8.PNG?raw=true)
 
+* Append streams Step을 통해 취합을 합니다.
+* Head hop에는 디자인팀으로부터 온 애로사항을 입력하여 해당 Step의 데이터를 먼저 불러와 위쪽 Row에 위치시킵니다.
+* Tail hop에는 영업/기획 부서로부터 온 애로사항을 입력하여 해당 Step의 데이터를 나중에 불러와 아래쪽 Row에 위치시킵니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/9.PNG?raw=true)
 
-<br/>
+* 취합된 데이터를 Filter rows Step을 통해 나눕니다.
+* 조건에 따라, 조건에 부합하는 Row들(결과값이 True인 Row들)은 디자인 팀에 전달할 개선점 Step으로 향하게 됩니다.
+* 조건에 따라, 조건에 부합하지 않는 Row들(결과값이 False인 Row들)은 영업/기획팀에 전달할 개선점 Step으로 향하게 됩니다. 
+* 자세한 내용은 아래 슬라이드를 참고하여 주십시요.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/10.PNG?raw=true)
+
+* 1번은 Filter rows Step으로 들어온 원본 데이터입니다. 애로사항 내용이 적혀있으며 대상 데이터 필드에 어느 팀을 대상으로 한 것인지도 나와있습니다. 
+* 2번은 Filter rows Step 편집창으로 조건 입력란에 대상 데이터 필드의 값이 "디자인"과 같은가? 라는 조건이 걸려있습니다.
+* 3-1 대상 데이터 필드의 값이 "디자인"과 동일한 Row들(결과값이 True인 Row들)은 디자인 팀에 전달할 개선점 Step으로 향하게 됩니다.
+* 3-2 대상 데이터 필드의 값이 "디자인"과 동일하지 않은 Row들(결과값이 False인 Row들)은 영업/기획팀에 전달할 개선점 Step으로 향하게 됩니다.
 
 <br/>
 
