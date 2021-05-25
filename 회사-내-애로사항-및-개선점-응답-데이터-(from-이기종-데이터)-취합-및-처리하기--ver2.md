@@ -121,7 +121,7 @@
 
 <br/>
 
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.PNG?raw=true)
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.png?raw=true)
 
 <br/>
 
