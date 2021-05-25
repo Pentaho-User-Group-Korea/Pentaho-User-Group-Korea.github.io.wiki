@@ -111,10 +111,6 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/15.PNG?raw=true)
 
-<br/>
-
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/compSurvey1/16.PNG?raw=true)
-
 * 펜타호의 장점은 이번 Case에서 수행한 것처럼, 각기 다른 형식의 데이터를 간단하게 취합하고 처리할 수 있다는 것입니다.
 * 그리고 이렇게 처리 로직을 한 번 만들어두면 이 것을 재사용하기 쉽다는 장점 또한 있습니다. (처리 파일이 .ktr확장자 파일로 저장됨)
 * 설령 담당자가 바뀐다고 하더라도, GUI 화면에 Workflow가 나와있기 때문에 이 처리 로직을 파악하고 재사용하기 쉽습니다.
