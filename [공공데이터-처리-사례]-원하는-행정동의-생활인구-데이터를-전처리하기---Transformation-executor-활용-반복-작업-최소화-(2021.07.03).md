@@ -17,7 +17,7 @@
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
 
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/livingCase1/17.PNG?raw=true)
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.png?raw=true)
 * 본 게시물은 요식업 상권분석 Case의 개괄적인 내용을 다루었습니다.
 * 각 Transformation별 세부 설명은 별개의 Wiki 게시글 및 Youtube 영상으로 제공할 예정입니다.
 
