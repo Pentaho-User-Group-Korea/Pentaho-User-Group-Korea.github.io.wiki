@@ -17,7 +17,7 @@
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
 <br/>
-
+<br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/2.PNG">
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
