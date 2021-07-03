@@ -16,26 +16,35 @@
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/1.PNG">
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/2.PNG">
 <br/>
+
 * 이번 Case의 데이터 처리 모듈 및 테스트 데이터의 구조는 위 화면에 나와있는 것과 같습니다.
 * Transformation executor를 통해 행정동 매핑정보를 한 Row씩 전달하고, 그 때마다 템플릿 모듈이 한 번씩 실행됩니다.
+
 <br/><br/><br/><br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/3.PNG">
 <br/>
+
 * 가장 먼저 행정동코드 매핑정보를 엑셀 파일로부터 불러옵니다.
 * input카테고리의 Microsoft Excel input Step을 활용합니다.
 * 해당 Step 편집창에 입력한 정보는 화면과 동일합니다.
+
 <br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/4.PNG">
 <br/>
+
 * Excel input Step을 통해 가져온 데이터의 형태는 좌측 화면과 같습니다.
 * 템플릿 모듈에 파라미터로 전달할 데이터는 행자부행정동코드와 행정동명입니다.
 * Transformation executor Step의 Parameter 옵션에서 이 두 필드의 값을 정해진 이름의 파라미터로 넣도록 설정해줍니다.
-<br/>
+
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/5.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+
+* 템플릿 모듈의 속성을 살펴보면 Target_Area_Code와 Target_Area_Name이라는 파라미터를 받도록 설정되어있습니다.
+* 이 파라미터에 담긴 값을 템플릿 모듈 안에 있는 Step에 입력하여 데이터 처리에 활용합니다.
+
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/6.PNG">
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
