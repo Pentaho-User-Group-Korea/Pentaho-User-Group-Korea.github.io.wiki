@@ -18,6 +18,9 @@
 <br/>
 
 * 이번 Case의 데이터 처리 모듈 및 테스트 데이터의 구조는 위 화면에 나와있는 것과 같습니다.
+* 행정동매핑정보_축소판 엑셀파일에는 현재 가져오고자 하는 행정동의 매핑정보만 남겨둔 상태입니다.
+* 실제 생활인구 데이터에는 여러 행정동의 데이터가 섞여있어 필터링이 필요한 상태입니다.
+* 행정동 매핑정보 안의 행자부행정동코드 데이터는 생활인구 데이터 필터링에, 행정동명 데이터는 결과 데이터 파일명 생성에 각각 활용할 예정입니다.
 * Transformation executor를 통해 행정동 매핑정보를 한 Row씩 전달하고, 그 때마다 템플릿 모듈이 한 번씩 실행됩니다.
 
 <br/><br/><br/><br/>
@@ -47,15 +50,24 @@
 <br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/6.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+
+* CSV input을 통하여 생활인구 데이터를 불러옵니다.
+
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/7.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+
+* Get variables Step을 통해 파라미터에 입력된 행정동코드를 TargetCode라는 필드에 저장합니다.
+* Filter rows Step에선 행정동코드 필드에 입력된 값이 TargetCode와 동일한 지 각 Row별로 체크한 뒤 조건에 맞는 Row만 추려냅니다.
+
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/8.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+
+* Memory group by Step을 통해 지나치게 세분화된 데이터를 시간대별로 집계합니다.
+  * EX : 2021.01.01일의 각 시간대별 데이터 ~ 2021.06.01일의 각 시간대별 데이터 = 50,000Row존재
+  * 이 데이터를 집계하여 2021년도 각 시간대별 평균 인구수 = 24 Row로 축약 (0시부터 23시까지)
+
 <br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/9.PNG">
 <br/>
