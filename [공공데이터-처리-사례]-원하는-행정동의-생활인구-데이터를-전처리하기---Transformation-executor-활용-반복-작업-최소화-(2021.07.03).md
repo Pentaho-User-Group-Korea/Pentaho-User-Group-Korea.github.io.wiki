@@ -62,17 +62,18 @@
 
 <br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/8.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/9.PNG">
 <br/>
+
 
 * Memory group by Step을 통해 지나치게 세분화된 데이터를 시간대별로 집계합니다.
   * EX : 2021.01.01일의 각 시간대별 데이터 ~ 2021.06.01일의 각 시간대별 데이터 = 50,000Row존재
   * 이 데이터를 집계하여 2021년도 각 시간대별 평균 인구수 = 24 Row로 축약 (0시부터 23시까지)
+* 이렇게 집계된 데이터를 XML output Step을 통해 개별 XML 파일 형태로 저장합니다.
+  * 앞 단계에서 행정동코드 매핑정보를 한 Row씩 총 7번 전달하므로 템플릿 모듈도 7번 실행이 됩니다.
+  * 그래서 해당 작업 수행 후 생성되는 XML파일은 7개가 됩니다.
 
-<br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/9.PNG">
-<br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/10.PNG">
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
