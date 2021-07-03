@@ -14,14 +14,11 @@
 <br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/1.PNG">
-<br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
-<br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/2.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+* 이번 Case의 데이터 처리 모듈 및 테스트 데이터의 구조는 위 화면에 나와있는 것과 같습니다.
+* Transformation executor를 통해 행정동 매핑정보를 한 Row씩 전달하고, 그 때마다 템플릿 모듈이 한 번씩 실행됩니다.
+<br/><br/><br/><br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/3.PNG">
 <br/>
