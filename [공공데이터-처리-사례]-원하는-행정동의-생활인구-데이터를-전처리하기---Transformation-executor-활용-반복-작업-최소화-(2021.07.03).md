@@ -22,11 +22,15 @@
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/3.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+* 가장 먼저 행정동코드 매핑정보를 엑셀 파일로부터 불러옵니다.
+* input카테고리의 Microsoft Excel input Step을 활용합니다.
+* 해당 Step 편집창에 입력한 정보는 화면과 동일합니다.
+<br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/4.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+* Excel input Step을 통해 가져온 데이터의 형태는 좌측 화면과 같습니다.
+* 템플릿 모듈에 파라미터로 전달할 데이터는 행자부행정동코드와 행정동명입니다.
+* Transformation executor Step의 Parameter 옵션에서 이 두 필드의 값을 정해진 이름의 파라미터로 넣도록 설정해줍니다.
 <br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/5.PNG">
 <br/>
