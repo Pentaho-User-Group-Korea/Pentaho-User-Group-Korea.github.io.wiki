@@ -87,4 +87,4 @@
 * 각 Transformation별 세부 설명은 별개의 Wiki 게시글 및 Youtube 영상으로 제공할 예정입니다.
 
 더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요.
-<https://www.youtube.com/watch?v=xnrWBryk83o>
+<https://youtu.be/e2QMGlgN5us>
