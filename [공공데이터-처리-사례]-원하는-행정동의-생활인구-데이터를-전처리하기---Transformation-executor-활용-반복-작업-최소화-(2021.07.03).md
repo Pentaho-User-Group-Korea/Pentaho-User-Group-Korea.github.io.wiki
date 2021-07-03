@@ -16,6 +16,45 @@
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/1.PNG">
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/2.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/3.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/4.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/5.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/6.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/7.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/8.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/9.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/10.PNG">
+<br/>
+* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.png?raw=true)
 * 본 게시물은 요식업 상권분석 Case의 개괄적인 내용을 다루었습니다.
