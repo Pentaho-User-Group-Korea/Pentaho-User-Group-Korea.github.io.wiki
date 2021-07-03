@@ -10,10 +10,10 @@
 * 사용한 원본 데이터 출처는 https://data.seoul.go.kr/dataVisual/seoul/seoulLivingPopulation.do 입니다.
 * 위 출처에서 다운로드받은 데이터를 간소화하여 샘플 데이터로 가공한 상태입니다.
 
-* 본 예제 관련 데이터 및 실행 파일들, SQL파일 등은 [깃헙 샘플 저장소](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/sample)에서 다운로드 받으신 다음 "바탕화면"에 압축을 풀으시면 됩니다.
+* 본 예제 관련 데이터 및 실행 파일들, SQL파일 등은 [깃헙 샘플 저장소](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Sample)에서 다운로드 받으신 다음 "바탕화면"에 압축을 풀으시면 됩니다.
 <br/>
 
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/sample/1.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/1.PNG">
 <br/>
 * 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
 
