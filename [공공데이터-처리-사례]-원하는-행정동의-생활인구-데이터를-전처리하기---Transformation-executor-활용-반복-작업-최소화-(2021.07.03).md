@@ -76,8 +76,11 @@
 <br/><br/><br/><br/>
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/10.PNG">
 <br/>
-* 금일 수행할 업무는 위의 슬라이드 내용과 같습니다.
-<br/>
+
+* Transformation executor없이 템플릿 모듈만 가지고 데이터 처리를 했다면 행정동 한 곳의 데이터를 얻기 위해 파라미터를 직접 입력한 뒤 모듈을 한 번 실행, 끝나면 그 다음 행정동의 데이터를 파라미터로 또 입력하고 실행, 이런 식으로 일일이 파라미터 입력 및 실행을 7번 반복했어야 할 것입니다.
+* 하지만 중간에 Transformation executor를 배치하여 파라미터를 한 Row씩 자동으로 입력하여 템플릿 모듈을 실행시켜서 한 번 모듈을 실행시킨 것만으로 원하는 행정동들의 모든 데이터를 각각의 개별 XML파일로 확보할 수 있게 되었습니다.
+
+<br/><br/><br/><br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.png?raw=true)
 * 본 게시물은 요식업 상권분석 Case의 개괄적인 내용을 다루었습니다.
