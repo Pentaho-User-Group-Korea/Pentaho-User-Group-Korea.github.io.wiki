@@ -18,4 +18,4 @@
 
 9. 서울시 생활인구 데이터 분석을 통한 요식업 상권분석 #7 최종 결과 도출 및 시각화 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/서울시-생활인구-데이터-분석을-통한-요식업-상권분석-%237-최종-결과-도출-및-시각화) [설명영상](https://youtu.be/2A9sYa2IfTw)
 
-10. 회사 내 애로사항 및 개선점 응답 데이터 (from 직원 대상 익명 설문조사) 취합 및 처리하기 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/회사-내-애로사항-및-개선점-응답-데이터-(from-직원-대상-익명-설문조사)-취합-및-처리하기) [설명영상](https://youtu.be/2A9sYa2IfTw)
+10. 회사 내 애로사항 및 개선점 응답 데이터 (from 직원 대상 익명 설문조사) 취합 및 처리하기 [상세설명](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/wiki/회사-내-애로사항-및-개선점-응답-데이터-(from-직원-대상-익명-설문조사)-취합-및-처리하기) [설명영상](https://youtu.be/1mzYl4MDe6E)
