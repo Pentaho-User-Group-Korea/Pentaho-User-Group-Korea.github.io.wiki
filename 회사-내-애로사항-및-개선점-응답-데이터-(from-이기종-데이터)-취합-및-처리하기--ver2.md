@@ -121,5 +121,5 @@
 
 <br/>
 
-더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요 (수정중)
-<https://www.youtube.com/watch?v=oElREo-oWgc>
+더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요
+<https://youtu.be/WXEDGc9umxs>
