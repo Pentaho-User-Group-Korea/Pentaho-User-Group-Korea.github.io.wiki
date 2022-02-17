@@ -11,27 +11,19 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드1.PNG?raw=true)
 
-* 1단계 처리데이터 폴더안의 낙성대동 1월 평균 생활인구 XML 파일의 데이터를 가져와 저녁 or 점심 시간대의 평균 생활인구 분포 데이터를 파일로 저장할 것입니다.
-* 생활인구 비교 결과 점심의 인구가 더 많으면 점심시간 대의 데이터가, 그 반대일 경우 저녁시간 대의 데이터가 파일로 저장되게 됩니다.
-
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드2.PNG?raw=true)
-* 이전 단계 (#5)에서 저장한 생활인구 수를 변수에서 불러온 다음 결과를 구하는 함수(formula Step 활용)에 Parameter로 넣으면 참 or 거짓 형태의 논리 데이터가 나옵니다.
-* 이 값을 timeResult라는 변수에 넣어 Job 실행 프로세스에서도 불러올 수 있게합니다.
+* Pentaho CE 버전을 PDI만 설치하면 data-integration이라는 폴더가 생기며 그 안에 samples 폴더를 살펴보시면 됩니다.
+* Pentaho EE 버전은 Pentaho/design-tools/ 디렉토리 안에 data-integration이라는 폴더가 생기며 이 안에 동일하게 samples 폴더가 있습니다.
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드3.PNG?raw=true)
-* simple evaluation Job Entry를 활용해 이전 Transformation에서 생성된 timeResult 변수의 값을 불러와 체크합니다.
-  * timeResult 변수의 값이 참이면 초록색 체크 화살표 방향으로 진행이 되어 저녁 시간 타겟으로 2차 처리가 실행됩니다.
-  * timeResult 변수의 값이 거짓이면 빨간색 X 화살표 방향으로 진행이 되어 점심 시간 타겟으로 2차 처리가 실행됩니다.
-  * 두 Transformation 모두 거의 모든 과정이 동일하기 때문에 저녁 시간대 기준으로 나머지 설명을 진행하겠습니다.
-<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드4.PNG?raw=true)
 
-* 모든 시간대의 데이터가 들어있는 1차 생활인구 데이터를 가져온 다음 각종 필터링 및 취합과정을 거쳐 2차 데이터로 저장합니다.
-* 파일로 저장한 다음 타겟 대상층에 대한 정보를 변수에 따로 담아 다음 단계로 전달합니다. (메타 데이터 생성을 위함)
+* Generate rows Step을 통해 데이터 Row를 생성하고 그 값을 Dummy Step에 있는 그대로 적재하는 샘플입니다.
+* 다른 샘플 예제에서도 이 두 Step을 각각 테스트 데이터 생성용 & 실행 결과 적재용으로 많이 활용합니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드5.PNG?raw=true)
 * Get variables로 저번 단계에서 저장해둔 각 시간대의 생활인구수를 가져옵니다.
