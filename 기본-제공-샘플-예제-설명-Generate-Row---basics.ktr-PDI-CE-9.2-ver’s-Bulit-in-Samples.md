@@ -1,5 +1,7 @@
 ## 키보드의 Ctrl키를 누른 상태에서 마우스 가운데의 휠을 조작하여 브라우저 크기를 확대한 다음 보는 것을 추천드립니다. (대략 130% ~ 200% 추천)
 
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드0.PNG?raw=true)
+
 * Pentaho CE 9.2 버전(PDI)을 설치하면 기본 제공되는 샘플 예제에 대한 설명입니다. 
   * Generate Row - basic.ktr 파일 관련 설명입니다.
   * Input 카테고리의 Generate rows Step의 기능과, 다른 Step에서도 보편적으로 사용되는 필드 설정란에 대한 설명이 주입니다.
