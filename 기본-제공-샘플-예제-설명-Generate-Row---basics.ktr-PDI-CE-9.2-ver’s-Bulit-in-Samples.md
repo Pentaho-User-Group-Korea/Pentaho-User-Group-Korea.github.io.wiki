@@ -26,37 +26,36 @@
 * 다른 샘플 예제에서도 이 두 Step을 각각 테스트 데이터 생성용 & 실행 결과 적재용으로 많이 활용합니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드5.PNG?raw=true)
-* Get variables로 저번 단계에서 저장해둔 각 시간대의 생활인구수를 가져옵니다.
-* 그 다음 Formula Step을 통해 저녁시간 대 생활인구수가 점심시간 대 생활인구수보다 많은 지 비교하게되고 이 결과는 Boolean, 논리형 데이터로 참{True} or 거짓{False}로 나오게 됩니다.
-* 이 결과는 Job파일 안에서 Transformation이 순차적으로 실행되는 도중, 이 Transformation 다음에 어떤 Transformation을 실행할 지 결정하게 됩니다.
+* 기본 내장 Sample 예제는 이미 완성된 Sample들을 제공하므로 바로 실행하여 결과를 살펴볼 수 있습니다.
+* 이 Sample은 Generate rows에 어떤 설정을 입력하였을때 어떤 값이 나오는지 살펴볼 수 있게끔 구성되어있습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드6.PNG?raw=true)
-* XML input Step을 통해 데이터를 가져옵니다.
-  * 미리보기로 대략적인 데이터의 형태를 파악합니다.
-  * male20to24, male25to29 등... 연령대 및 성별이 지나치게 세분화되어 있습니다.
-
+* 세부 설정을 위에서부터 살펴보겠습니다.
+* Step 편집창의 '제한' 설정은 이 Step을 통해 생성해낼 데이터 Row의 개수를 의미합니다.
+* 현재 이 설정값이 10으로 되어있기 때문에 결과 데이터셋에 Row가 10개 생성된 것입니다.
 <br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드7.PNG">
 
-* 영업 시간대가 아닌 시간대의 데이터를 필터링합니다.
-* 저녁시간대를 기준으로 설명하면 hour 데이터필드의 값이 17보다 크거나 같은, 즉 5시 이후의 데이터만 가져오도록 조건을 겁니다.
+* 필드 관련 설정 같은 경우엔 현재 예제에서 적용된 설정들만 정리해놓았습니다.
+* 이 필드 관련 설정은 다른 Step에서도 동일하거나 유사한 형태로 사용됩니다.
+* 이 설정값을 어떻게 입력하느냐에 따라 다른 데이터가 생성되게 됩니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드8.PNG?raw=true)
 
-* Formula Step을 통해 4개의 필드를 생성합니다.
-* 각각 청년 남성,장년 남성,청년 여성,장년 여성의 데이터를 담을 데이터필드입니다.
-* 그 다음 각 필드에 해당하는 필드들의 값을 더하여 (SUM함수를 활용하여) 넣습니다. 
+* 이름은 말 그대로 필드의 이름을 의미하며 이 이름은 중복되면 안 됩니다.
+* 실행 결과에서도 보이듯이 입력한 이름이 그대로 결과 데이터셋의 필드명이 된 것을 알 수 있습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드9.PNG?raw=true)
 
-* Select values Step을 통해 이미 집계가 끝나 의미가 없는 세부 연령대 별 데이터 필드를 삭제합니다.
+* 필드 별로 살펴보겠습니다.
+* 실수 (소수점이 포함된 숫자)형 데이터를 받는 FieldAsNumber 
 
 <br/>
 
