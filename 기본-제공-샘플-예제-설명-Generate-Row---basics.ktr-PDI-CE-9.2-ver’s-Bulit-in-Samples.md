@@ -55,43 +55,49 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드9.PNG?raw=true)
 
 * 필드 별로 살펴보겠습니다.
-* 실수 (소수점이 포함된 숫자)형 데이터를 받는 FieldAsNumber 
+* 실수 (소수점이 포함된 숫자)형 데이터를 받는 FieldAsNumber는 데이터형, 소수, 값, Set empty string? 설정이 되어있습니다.
+* 소수는 어떤 문자를 소수점으로 사용할 지 입력하는 설정란입니다.
+* Set empty string?의 경우, 이 설정을 예로 바꾸면, 설령 '값' 설정란에 어떤 값이 입력되어 있어도 그 값이 나오지 않고 '공백' 문자열이 입력되어, 해당 필드의 모든 값이 텅빈 상태로 입력되게 됩니다.
+* 이 필드 같은 경우엔 값에 입력한 값이 별 수정 없이 있는 그대로 출력되는 것을 볼 수 있습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드10.PNG?raw=true)
 
-* 타겟 시간대의 한 시간 당 평균 생활인구 수를 구하기 위해 Memory group by Step을 활용합니다.
-* 각 데이터 필드의 값을 각각 집계하여 각 타겟층 별 평균 인구 수를 구합니다.
+* String ( 문자열 ) 데이터형을 입력받으며 길이 설정을 20으로 해둔 필드입니다.
+* Test라는 글자는 4자리 밖에 되지 않지만, 나머지 16자리를 다른 문자 등으로 채우지는 않으며 결과에 있는 그대로 나옵니다.
+* String 타입에 '길이'라는 설정이 적용되는 방식은 숫자형 데이터에 '길이' 설정이 적용되는 방식과 약간 다릅니다.
+* 자세한 내용은 FieldAsBigNumber 필드 관련 설명 참조바랍니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드11.PNG?raw=true)
 
-* 이렇게 처리된 결과를 XML파일로 저장합니다.
-* 2차 데이터 폴더 안에 저장되며, 이 안의 내용은 추가 데이터 처리 과정의 원본이 되거나 시각화의 대상이 됩니다.
+* 이번 샘플에서 유일하게 '형식' 설정이 된 필드입니다.
+* 데이터형에 Date라는 날짜형 데이터를 입력받도록 세팅했기 때문에 형식 설정을 클릭하면 날짜 관련 포맷 양식이 나오게 됩니다.
+* 데이터형에 다른 데이터형이 입력되었다면 해당 데이터형에 맞는 형식이 자동으로 나옵니다.
+* 현재는 입력된 값 '2006-07-27'이라는 값이 형식에 입력된 날짜 표기법과 동일하여 있는 그대로 결과창에 나왔습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드12.PNG?raw=true)
 
-* Formula Step을 활용한 다음 max 함수를 사용해 각 데이터 필드의 값을 비교하여 최대 값을 지닌 데이터 필드의 값을 TopCust라는 데이터 필드의 값으로 넣습니다.
+* 결과 창에 표출되는 것은 'Y'라고 나오는데, 추후 DB 적재 관련 컨텐츠를 만들면서 이 값이 'Y'라고 입력이 되는지, Boolean 형 데이터가 입력되는지는 추후 컨텐츠를 통해 알려드리겠습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드13.PNG?raw=true)
 
-* targetGender, targetHour, targetAge 데이터 필드를 새로 생성하고 그 안에 타겟 성별, 시간대, 연령 정보를 넣습니다.
-* Modified JavaScript value Step을 활용하여 간단한 Switch Case 문을 자바스크립트로 구현하였습니다.
-* 맨 위의 3줄은 데이터를 담을 자바스크립트 변수를 선언해둔 것입니다.
-* 그 다음 Switch Case문이 돌아가고, TopCust 데이터 필드의 값을 가져와 그 것이 어떤 데이터필드의 값과 같은 지 비교문을 돌립니다.
-* 만약 TopCust필드의 값이 특정 타겟층의 필드값과 동일하다면 위에 선언한 변수 3개에 해당 타겟층의 정보가 입력되게 됩니다.
+* 5번째 필드는 형태가 상대적으로 단순합니다.
+* Integer ( 소수점이 없는 정수 ) 데이터를 입력받으며 12345라는 값 외엔 별도 설정이 없어서 해당 값이 고스란히 나옵니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드14.PNG?raw=true)
 
-* 이렇게 얻어낸 타겟 정보를 변수에 담아 다음 단계로 전달합니다.
+* 마지막 필드는 '길이'와 '정밀도' 설정이 숫자형 데이터에 적용된 예시입니다.
+* 특이사항으로 '정밀도' 설정에 입력된 값 만큼 소수점이 생성된 다음에 '길이'에 입력한 숫자만큼의 자리수를 채웁니다.
+* 길이가 먼저 적용되었다면 000001.2345이런 식으로 되었을 수도 있는데, 정밀도 설정도 같이 적용되어 소수점이 5째 자리까지 표기된 다음에 길이가 적용되어 나머지 모자란 부분이 앞쪽에 0000이 채워져 최종적으로 00001.23450이라는 결과가 나왔습니다.
 
 <br/>
 
@@ -102,6 +108,6 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_gen_row/슬라이드16.PNG?raw=true)
 
 <br/>
-다음 게시물 #7에선 '최종 결과 도출 및 시각화'에 대한 내용이 이어질 예정입니다.
+계속해서 Pentaho의 기본 샘플에 대한 소개 컨텐츠를 만들어나가도록 하겠습니다.
 
 더 자세한 설명이 필요하시면 해당 예제를 설명한 영상을 참고하여 주십시요 (수정중)
