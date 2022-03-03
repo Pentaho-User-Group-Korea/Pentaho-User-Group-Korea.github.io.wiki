@@ -21,11 +21,13 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드3.PNG?raw=true)
 
 * Generate rows Step + Add sequence Step을 통해 테스트 데이터셋을 만든 다음 Clone row Step으로 각 Row를 복제하여 데이터의 양을 늘리는 로직입니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드4.PNG?raw=true)
 
 * 이 Sample 안에서 수행되는 데이터 처리 과정을 위와 같이 도식화 해보았습니다.
 * 전체적인 흐름은 위와 같고 아래 슬라이드부터 각 단계별 상세 설명을 해보겠습니다.
+<br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드5.PNG?raw=true)
 * Generate rows Step을 통해 테스트 데이터셋을 만드는 과정에 대한 설명입니다.
@@ -35,15 +37,24 @@
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드6.PNG?raw=true)
-* Clone row를 통해 데이터 Row가 어떻게 복제되는지 알기 위해선 각 Row가 구분
+* Clone row를 통해 데이터 Row가 어떻게 복제되는지 알기 위해선 각 Row를 구분할 수 있는 고유값이 필요합니다.
+* 그래서 Add sequence Step을 통해 중복되지 않는 ID값을 생성해냅니다.
+* 값의 이름에 'id'가 입력되어서 id라는 이름의 필드가 생성되었으며 이 안에 1부터 시작하며 1씩 증가하는 시퀀스값이 입력됩니다.
 
 <br/>
 
 <img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드7.PNG">
 
-* 실제 Sample 구동 결과는 위 슬라이드에 나온 것과 같습니다.
-* Append streams는 데이터를 병합하는 Pentaho의 여러 기능 중에서 가장 단순한 축에 속합니다.
-* 사용하기 쉽지만, 반면에 여러 한계점 또한 존재하는데 그 부분은 위 장표에 노란색으로 강조되어있습니다.
+* Clone row를 통해 각 Row를 복제합니다.
+  * Sample 실행 결과에서 노란색으로 음영처리된 Row들이 복제된 Row입니다.
+* Clone row 설정 중 '복제 개수' 설정이 2였기 때문에 원본 Row 아래에 복제 Row 2개가 생성됩니다.
+* 그리고 '복제 표시 추가' 설정 체크 & 복제 표시 필드 = 'flag'라고 설정해놓아서, flag라는 이름의 필드에 이 Row가 복제된 Row인지 아닌지가 표출됩니다.
+  * Y = 복제된 Row
+  * N = 복제된 Row가 아닌 원본 Row
+* 복제된 패턴을 살펴보면 1,2,3,4,5 Row 아래에 1,2,3,4,5 Row가 Append되는 것이 아니라 각 Row 아래에 복제되는 것을 알 수 있습니다.
+* 기존 데이터셋의 Sort (정렬) 형태는 변하지 않은 것을 볼 수 있습니다.
+* 이처럼 기존 데이터셋의 정렬 및 성질은 그대로 두면서 데이터 Row의 개수만 늘려야할 경우 활용가능한 Step입니다.
+* 불균형 데이터셋을 가지고 있는 상태에서 모자란 쪽의 데이터 셋의 양을 늘려 균형 데이터셋을 만들어 모델 학습에 사용할 때 유용합니다.
 
 <br/>
 
