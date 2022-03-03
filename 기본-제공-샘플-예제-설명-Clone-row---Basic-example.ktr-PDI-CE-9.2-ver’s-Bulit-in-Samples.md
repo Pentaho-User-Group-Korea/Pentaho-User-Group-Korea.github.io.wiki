@@ -3,8 +3,8 @@
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드0.PNG?raw=true)
 
 * Pentaho CE 9.2 버전(PDI)을 설치하면 기본 제공되는 샘플 예제에 대한 설명입니다. 
-  * Append streams - Basic example.ktr 파일 관련 설명입니다.
-  * Append streams Step의 기능 설명이 주입니다.
+  * Clone row - Basic example.ktr 파일 관련 설명입니다.
+  * Clone row Step의 기능 설명이 주입니다.
 
 * 각 과정을 캡쳐하고 편집한 슬라이드 이미지들과 부연 설명을 위한 텍스트가 주 내용입니다.
 * 처음에 이미지를 하나 표출하고 그 아래에 설명이 있는 식으로 작성하였으니 참고 바랍니다.
@@ -20,28 +20,22 @@
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드3.PNG?raw=true)
 
-* Generate rows Step 2개를 통해 테스트 데이터셋 2개를 만든 다음 Append streams Step으로 병합하는 로직입니다.
+* Generate rows Step + Add sequence Step을 통해 테스트 데이터셋을 만든 다음 Clone row Step으로 각 Row를 복제하여 데이터의 양을 늘리는 로직입니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드4.PNG?raw=true)
 
-* 이 Sample 안에서 수행되는 데이터 병합 과정을 위와 같이 도식화 해보았습니다.
+* 이 Sample 안에서 수행되는 데이터 처리 과정을 위와 같이 도식화 해보았습니다.
 * 전체적인 흐름은 위와 같고 아래 슬라이드부터 각 단계별 상세 설명을 해보겠습니다.
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드5.PNG?raw=true)
-* 테스트 데이터셋을 만드는 Step 2개는 '값' 설정 부분을 제외하고 모든 부분이 똑같습니다.
-* 데이터 필드의 '이름', '데이터형'이 동일해야만 Append streams Step으로 병합이 가능하기 때문입니다.
-* 다만 '제한' 설정 같은 경우에는 이 값이 달라도 상관없습니다.
-* Row의 개수가 다르다고 하여도, 필드 설정만 동일하면 Append streams Step으로 병합이 가능하기 때문입니다.
+* Generate rows Step을 통해 테스트 데이터셋을 만드는 과정에 대한 설명입니다.
+* 필드 2개를 생성하게 되어있으며 '제한' 설정값이 5이기 때문에 2 X 5 사이즈의 데이터 셋이 생성됩니다.
+* 이렇게 생성된 데이터셋은 각 Row의 값이 전부 동일하다는 특징이 있습니다.
 
 <br/>
 
 ![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/sample_clone_row_basic/슬라이드6.PNG?raw=true)
-* Append streams Step의 편집창은 굉장히 단순합니다.
-* Head hop와 Tail hop 설정만 해주면 되는 구조입니다.
-  * 먼저 병합할 데이터가 들어있는 Step = Head hop
-  * 나중에 병합할 데이터가 들어있는 Step = Tail Hop
-* 다만 이 Step을 배치한 다음, 미리 Hop를 통해 연결된 Step을 세팅해놓아야만 위와 같이 hop를 세팅할 수 있습니다.
-* Hop를 통해 연결된 Step이 없다면 Append streams Step 편집창에서 Head / Tail hop 세팅이 되지 않습니다.
+* Clone row를 통해 데이터 Row가 어떻게 복제되는지 알기 위해선 각 Row가 구분
 
 <br/>
 
