@@ -10,11 +10,11 @@
 * 사용한 원본 데이터 출처는 https://data.seoul.go.kr/dataVisual/seoul/seoulLivingPopulation.do 입니다.
 * 위 출처에서 다운로드받은 데이터를 간소화하여 샘플 데이터로 가공한 상태입니다.
 
-* 본 예제 관련 데이터 및 실행 파일들, SQL파일 등은 [깃헙 샘플 저장소](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Sample)에서 다운로드 받으신 다음 "바탕화면"에 압축을 풀으시면 됩니다.
+* 본 예제 관련 데이터 및 실행 파일들, SQL파일 등은 [깃헙 샘플 저장소](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Sample)에서 다운로드 받으신 다음 "바탕화면"에 압축을 풀으시면 됩니다.
 <br/>
 
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/1.PNG">
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/2.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/1.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/2.PNG">
 <br/>
 
 * 이번 Case의 데이터 처리 모듈 및 테스트 데이터의 구조는 위 화면에 나와있는 것과 같습니다.
@@ -25,7 +25,7 @@
 
 <br/><br/><br/><br/>
 
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/3.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/3.PNG">
 <br/>
 
 * 가장 먼저 행정동코드 매핑정보를 엑셀 파일로부터 불러옵니다.
@@ -33,7 +33,7 @@
 * 해당 Step 편집창에 입력한 정보는 화면과 동일합니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/4.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/4.PNG">
 <br/>
 
 * Excel input Step을 통해 가져온 데이터의 형태는 좌측 화면과 같습니다.
@@ -41,40 +41,40 @@
 * Transformation executor Step의 Parameter 옵션에서 이 두 필드의 값을 정해진 이름의 파라미터로 넣도록 설정해줍니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/5.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/5.PNG">
 <br/>
 
 * 템플릿 모듈의 속성을 살펴보면 Target_Area_Code와 Target_Area_Name이라는 파라미터를 받도록 설정되어있습니다.
 * 이 파라미터에 담긴 값을 템플릿 모듈 안에 있는 Step에 입력하여 데이터 처리에 활용합니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/6.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/6.PNG">
 <br/>
 
 * CSV input을 통하여 생활인구 데이터를 불러옵니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/7.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/7.PNG">
 <br/>
 
 * Get variables Step을 통해 파라미터에 입력된 행정동코드를 TargetCode라는 필드에 저장합니다.
 * Filter rows Step에선 행정동코드 필드에 입력된 값이 TargetCode와 동일한 지 각 Row별로 체크한 뒤 조건에 맞는 Row만 추려냅니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/8.PNG">
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/9.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/8.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/9.PNG">
 <br/>
 
 
 * Memory group by Step을 통해 지나치게 세분화된 데이터를 시간대별로 집계합니다.
-  * EX : 2021.01.01일의 각 시간대별 데이터 ~ 2021.06.01일의 각 시간대별 데이터 = 50,000Row존재
+  * EX : 2021.01.01일의 각 시간대별 데이터 ~ 2021.06.01일의 각 시간대별 데이터 = 50,000 Row존재
   * 이 데이터를 집계하여 2021년도 각 시간대별 평균 인구수 = 24 Row로 축약 (0시부터 23시까지)
 * 이렇게 집계된 데이터를 XML output Step을 통해 개별 XML 파일 형태로 저장합니다.
   * 앞 단계에서 행정동코드 매핑정보를 한 Row씩 총 7번 전달하므로 템플릿 모듈도 7번 실행이 됩니다.
   * 그래서 해당 작업 수행 후 생성되는 XML파일은 7개가 됩니다.
 
 <br/><br/><br/><br/>
-<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/GetDataFromSeoul/Image/10.PNG">
+<img src="https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/GetDataFromSeoul/Image/10.PNG">
 <br/>
 
 * Transformation executor없이 템플릿 모듈만 가지고 데이터 처리를 했다면 행정동 한 곳의 데이터를 얻기 위해 파라미터를 직접 입력한 뒤 모듈을 한 번 실행, 끝나면 그 다음 행정동의 데이터를 파라미터로 또 입력하고 실행, 이런 식으로 일일이 파라미터 입력 및 실행을 7번 반복했어야 할 것입니다.
@@ -82,7 +82,7 @@
 
 <br/><br/><br/><br/>
 
-![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/copyrights/copyright_bosco.png?raw=true)
+![이미지없음](https://github.com/Pentaho-User-Group-Korea/Pentaho-User-Group-Korea.github.io/blob/main/case/wiki_post/copyrights/copyright_bosco.png?raw=true)
 * 본 게시물은 요식업 상권분석 Case의 개괄적인 내용을 다루었습니다.
 * 각 Transformation별 세부 설명은 별개의 Wiki 게시글 및 Youtube 영상으로 제공할 예정입니다.
 
